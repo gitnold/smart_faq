@@ -32,7 +32,7 @@ with tab_text:
                                 timeout=60,
                             )
                             if tts_resp.status_code == 200:
-                                st.audio(tts_resp.content, format="audio/wav", autoplay=True)
+                                st.audio(tts_resp.content, format="audio/mpeg", autoplay=True)
                             else:
                                 st.error("TTS synthesis failed.")
                     elif resp.status_code == 404:
@@ -84,7 +84,7 @@ with tab_voice:
                                         timeout=60,
                                     )
                                     if tts_resp.status_code == 200:
-                                        st.audio(tts_resp.content, format="audio/wav", autoplay=True)
+                                        st.audio(tts_resp.content, format="audio/mpeg", autoplay=True)
                                     else:
                                         st.error("TTS synthesis failed.")
                             elif query_resp.status_code == 404:
@@ -137,7 +137,7 @@ with tab_voice:
                                         timeout=60,
                                     )
                                     if tts_resp.status_code == 200:
-                                        st.audio(tts_resp.content, format="audio/wav", autoplay=True)
+                                        st.audio(tts_resp.content, format="audio/mpeg", autoplay=True)
                                     else:
                                         st.error("TTS synthesis failed.")
                             elif query_resp.status_code == 404:
