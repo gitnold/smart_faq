@@ -8,12 +8,14 @@ from app.api.whatsapp import whatsapp_router
 from app.api.voice import voice_router
 from app.core.grammar import load_grammar
 from app.core.responses import get_response
+from app.services.speech import load_whisper
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     load_grammar()
     get_response("admission")
+    load_whisper()
     yield
 
 
